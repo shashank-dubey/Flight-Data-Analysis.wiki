@@ -12,4 +12,4 @@ We have shared all the Jar and java files in the folder for the reference of the
 
 * Output.txt file contains Output of all the above questions in response to an increasing data size (from 1 year to 22 years).
 * Algorithms.txt contains all the Algorithm required for the above analysis.
-* Commands.txt contains all the process involved from the installation of Oozie to the establishment of worflow of our Map Reduce jobs in Oozie.
+* Commands.txt contains all the process involved from the installation of Oozie to the establishment of workflow of our Map Reduce jobs in Oozie.
