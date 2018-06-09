@@ -8,7 +8,7 @@ In this project, I have developed an Oozie workflow to process and analyze a lar
 a). the 3 airlines with the highest and lowest probability, respectively, for being on schedule; 
 b). the 3 airports with the longest and shortest average taxi time per flight (both in and out), respectively; and 
 c). the most common reason for flight cancellations.
-We have shared all the Jar and java files in the folder for the reference of the above question.
+I have shared all the Jar and java files in the folder for the reference of the above question.
 
 * Output.txt file contains Output of all the above questions in response to an increasing data size (from 1 year to 22 years).
 * Algorithms.txt contains all the Algorithm required for the above analysis.
